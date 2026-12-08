@@ -16,7 +16,13 @@
       "name": "쿠첸 더핏 슬림 전기 압력밥솥 6인용",
       "subtitle": "CRS-FSWD0640W · 화이트",
       "point": "6인용 압력 취사 · 에너지효율 1등급 · 밥맛 만족 86%",
-      "price": { "list": 209000, "sale": 135590, "discount": 35, "wow": 127450, "wowDiscount": 39 },
+      "price": {
+        "list": 209000,
+        "sale": 135590,
+        "discount": 35,
+        "wow": 127450,
+        "wowDiscount": 39
+      },
       "rating": 4.7,
       "reviews": 8114,
       "coupang": "https://link.coupang.com/a/jjj1opCEVw",
@@ -31,7 +37,11 @@
       "name": "트리오 항균 주방세제 12kg",
       "subtitle": "대용량 리필 · 100g당 122원",
       "point": "향 73%·세척력 66% 만족 · 한 달 1만 명 이상 구매",
-      "price": { "list": 25900, "sale": 14680, "discount": 43 },
+      "price": {
+        "list": 25900,
+        "sale": 14680,
+        "discount": 43
+      },
       "rating": 4.8,
       "reviews": 121934,
       "coupang": "https://link.coupang.com/a/jjjZCWp1KS",
@@ -46,7 +56,11 @@
       "name": "쿠쿠 에어프라이어 5.5L",
       "subtitle": "CAF-G0610TB · 블랙 · 터치식",
       "point": "5.5L 바스켓형 · 무료배송 · 조리 간편 후기 87%",
-      "price": { "list": 84860, "sale": 78160, "discount": 7 },
+      "price": {
+        "list": 84860,
+        "sale": 78160,
+        "discount": 7
+      },
       "rating": 4.8,
       "reviews": 2663,
       "coupang": "https://link.coupang.com/a/jhEZ0lzadE",
@@ -61,7 +75,9 @@
       "name": "해피데이 따뜻해 포켓용 핫팩 100g 40개",
       "subtitle": "국내생산 · 한 장 371원",
       "point": "가로 10.5×세로 14cm · KC 안전확인 · 유통기한 2028년 이후",
-      "price": { "sale": 14840 },
+      "price": {
+        "sale": 14840
+      },
       "rating": 4.7,
       "reviews": 87916,
       "coupang": "https://link.coupang.com/a/jhEYcfwgiy",
@@ -76,7 +92,11 @@
       "name": "일신한일의료기 27년형 전자파없는 원적외선 전기장판 퀸",
       "subtitle": "차콜 · 150×200cm",
       "point": "EMF 인증 · 과열방지·타이머 · 세탁 가능",
-      "price": { "list": 210000, "sale": 139000, "discount": 33 },
+      "price": {
+        "list": 210000,
+        "sale": 139000,
+        "discount": 33
+      },
       "rating": 4.8,
       "reviews": 2066,
       "coupang": "https://link.coupang.com/a/jfZWLNXDWK",
@@ -91,7 +111,11 @@
       "name": "코멧 오리지널 유아용 아기물티슈 캡형 100매×10개",
       "subtitle": "1매당 11원 · 로켓배송",
       "point": "한 달 10만 명 이상 구매 · 496,194개 상품평",
-      "price": { "list": 18000, "sale": 10890, "discount": 39 },
+      "price": {
+        "list": 18000,
+        "sale": 10890,
+        "discount": 39
+      },
       "rating": 4.8,
       "reviews": 496194,
       "coupang": "https://link.coupang.com/a/jfZUSGMlJk",
@@ -105,8 +129,12 @@
       "emoji": "🧺",
       "name": "테크 베이킹소다 실내건조 액체세제 3L",
       "subtitle": "100ml당 294원",
-      "point": "실내건조 전용 · 상품평 13,513개",
-      "price": { "list": 21900, "sale": 8830, "discount": 59 },
+      "point": "실내건조 전용 · 한 달 2,000명 이상 구매",
+      "price": {
+        "list": 21900,
+        "sale": 8830,
+        "discount": 59
+      },
       "reviews": 13513,
       "coupang": "https://link.coupang.com/a/jelbI5OG0y",
       "shorts": "https://youtube.com/shorts/oafNz-Kswr0",
@@ -119,8 +147,12 @@
       "emoji": "🧻",
       "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤",
       "subtitle": "10m당 133원",
-      "point": "한 달 20만 명 이상 구매 · 965,062개 상품평",
-      "price": { "list": 19900, "sale": 11990, "discount": 39 },
+      "point": "한 달 20만 명 이상 구매되는 3겹 화장지",
+      "price": {
+        "list": 19900,
+        "sale": 11990,
+        "discount": 39
+      },
       "rating": 4.7,
       "reviews": 965062,
       "coupang": "https://link.coupang.com/a/jek96Tc6U0",
@@ -134,8 +166,10 @@
       "emoji": "🍬",
       "name": "무설탕 스위스 허브캔디 리콜라 레몬민트 342g",
       "subtitle": "무설탕 · 342g",
-      "point": "별점 5.0 · 상품평 18,919개",
-      "price": { "sale": 11940 },
+      "point": "가볍게 즐기는 무설탕 레몬민트",
+      "price": {
+        "sale": 11940
+      },
       "rating": 5.0,
       "reviews": 18919,
       "coupang": "https://link.coupang.com/a/jcIFIw2apU",
@@ -150,7 +184,11 @@
       "name": "한경희생활과학 초저소음 물멍 무드등 가습기 4L",
       "subtitle": "HAAN-HD700M · 핑크 그레이",
       "point": "4L 대용량 · 초저소음 · 무드등",
-      "price": { "list": 44750, "sale": 29890, "discount": 33 },
+      "price": {
+        "list": 44750,
+        "sale": 29890,
+        "discount": 33
+      },
       "rating": 4.5,
       "reviews": 4380,
       "coupang": "https://link.coupang.com/a/jcGv1dRcE8",
