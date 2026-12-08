@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>대니얼픽 · Daniel's Pick — 영상 속 검증된 생필품·생활가전 모아보기</title>
+<meta name="description" content="대니얼픽이 직접 확인해 소개한 생필품·생활가전을 한 페이지에 모았습니다. 매일 오후 5시 새 상품 업데이트." />
+<meta name="theme-color" content="#F7F3EC" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="대니얼픽 · Daniel's Pick" />
+<meta property="og:description" content="영상 속 검증된 생필품·생활가전 모아보기" />
+<meta property="og:url" content="https://pnsland.github.io/daniel-pick/" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2320'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F7F3EC' font-family='Georgia,serif'%3ED%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://link.coupang.com" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__inner">
+    <p class="hero__eyebrow">Daily Curation · 매일 오후 5시 업데이트</p>
+    <h1 class="hero__title">대니얼픽</h1>
+    <p class="hero__en">Daniel&rsquo;s Pick</p>
+    <p class="hero__tagline">영상 속 검증된 생필품·생활가전 모아보기</p>
+  </div>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="toolbar__inner">
+    <div class="search">
+      <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명으로 찾기 (예: 밥솥, 세제)" aria-label="상품 검색" />
+      <button id="qClear" class="search__clear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="카테고리 필터"></nav>
+  </div>
+</div>
+
+<main class="main">
+  <div class="count-row">
+    <p class="count" id="count" aria-live="polite"></p>
+    <p class="count__note">최신순</p>
+  </div>
+  <section class="list" id="list" aria-label="상품 목록"></section>
+  <p class="empty" id="empty" hidden>검색 결과가 없습니다. 다른 상품명으로 찾아보세요.</p>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <p class="footer__title">대니얼픽 · Daniel&rsquo;s Pick</p>
+    <p class="footer__desc">매일 오후 5시, 직접 확인한 생활용품을 소개합니다.</p>
+  </div>
+  <div class="footer__links">
+    <a href="https://www.youtube.com/@%EB%8C%80%EB%8B%88%EC%96%BC%ED%94%BD" target="_blank" rel="noopener">유튜브 채널</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://blog.naver.com/pnsland" target="_blank" rel="noopener">네이버 블로그</a>
+  </div>
+  <p class="disclosure">
+    이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </p>
+  <p class="footer__meta">가격·별점·상품평 수는 소개 시점의 쿠팡 표시값이며, 현재 판매가와 다를 수 있습니다.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
