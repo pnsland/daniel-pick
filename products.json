@@ -9,6 +9,25 @@
   },
   "products": [
     {
+      "id": "kkokkobag-cute-chicken-plush-bag-28cm",
+      "date": "2026-12-09",
+      "category": "생활필수품",
+      "emoji": "🐔",
+      "name": "유니크한 엉뚱 매력 꼬꼬백 귀여운 닭 인형 가방, 화이트",
+      "subtitle": "28×20cm · 숄더스트랩 포함",
+      "point": "정가 14,700원 → 34% 할인 · 등 지퍼로 휴대폰·지갑 수납 · 별점 5.0",
+      "price": {
+        "list": 14700,
+        "sale": 9700,
+        "discount": 34
+      },
+      "rating": 5.0,
+      "reviews": 54,
+      "coupang": "https://link.coupang.com/a/jlkcwbpgFo",
+      "shorts": "https://youtube.com/shorts/KDihKKf-610",
+      "video": "https://youtu.be/RAsduk8Z0VY"
+    },
+    {
       "id": "namman-duck-soap-dish-white-2",
       "date": "2026-12-09",
       "category": "생활필수품",
