@@ -9,6 +9,25 @@
   },
   "products": [
     {
+      "id": "namman-duck-soap-dish-white-2",
+      "date": "2026-12-09",
+      "category": "생활필수품",
+      "emoji": "🦆",
+      "name": "낭만마켓 물빠짐 오리 비누 받침대, 화이트, 2개",
+      "subtitle": "화이트 2개 · 오리 부리 배수",
+      "point": "정가 15,000원 → 74% 할인 · 부리로 물이 빠져 비누가 뽀송 · 별점 4.5",
+      "price": {
+        "list": 15000,
+        "sale": 3890,
+        "discount": 74
+      },
+      "rating": 4.5,
+      "reviews": 150,
+      "coupang": "https://link.coupang.com/a/jlj4OD3j64",
+      "shorts": "https://youtube.com/shorts/bSaVaBksu8c",
+      "video": "https://youtu.be/W-b-Le-yrbQ"
+    },
+    {
       "id": "melodysocks-long-fleece-sleep-socks-m172",
       "date": "2026-12-09",
       "category": "생활필수품",
