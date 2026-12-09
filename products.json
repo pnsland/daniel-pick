@@ -9,6 +9,25 @@
   },
   "products": [
     {
+      "id": "melodysocks-long-fleece-sleep-socks-m172",
+      "date": "2026-12-09",
+      "category": "생활필수품",
+      "emoji": "🧦",
+      "name": "멜로디삭스 국산 롱 수면양말 m172",
+      "subtitle": "국산 · 무릎까지 오는 롱 · 극세사 양털",
+      "point": "발 시린 겨울밤용 · 별점 5.0 · 상품평 3,143개",
+      "price": {
+        "list": 24000,
+        "sale": 15900,
+        "discount": 33
+      },
+      "rating": 5.0,
+      "reviews": 3143,
+      "coupang": "https://link.coupang.com/a/ljljSZb4Nmm",
+      "shorts": "https://youtube.com/shorts/p2rT_fKuQSM",
+      "video": "https://youtu.be/Xe86pugzAao"
+    },
+    {
       "id": "sparkle-unlabeled-water-2l-12",
       "date": "2026-12-09",
       "category": "생활필수품",
