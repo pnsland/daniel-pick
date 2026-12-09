@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,63 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "sparkle-unlabeled-water-2l-12",
+      "date": "2026-12-09",
+      "category": "생활필수품",
+      "emoji": "💧",
+      "name": "스파클 생수 무라벨, 2L, 12개",
+      "subtitle": "2L × 12병 · 무라벨",
+      "point": "라벨 없이 분리수거 · 한 병 524원꼴 · 별점 5.0",
+      "price": {
+        "list": 9190,
+        "sale": 6290,
+        "discount": 31
+      },
+      "rating": 5.0,
+      "reviews": 879071,
+      "coupang": "https://link.coupang.com/a/jkY20NvNFA",
+      "shorts": "https://youtube.com/shorts/b6jpF_-i0-s",
+      "video": "https://youtu.be/jM2bcqR9SKk"
+    },
+    {
+      "id": "hetbahn-white-rice-210g-24",
+      "date": "2026-12-09",
+      "category": "생활필수품",
+      "emoji": "🍚",
+      "name": "햇반 백미밥, 210g, 24개",
+      "subtitle": "210g × 24개 · 한 끼 1,087원꼴",
+      "point": "전자레인지에 데우면 따뜻한 밥 한 공기 · 별점 4.8",
+      "price": {
+        "list": 32890,
+        "sale": 26080,
+        "discount": 20
+      },
+      "rating": 4.8,
+      "reviews": 599907,
+      "coupang": "https://link.coupang.com/a/jkY4L5mtDE",
+      "shorts": "https://youtube.com/shorts/D5pLXdFT_gE",
+      "video": "https://youtu.be/zNT0LstwP78"
+    },
+    {
+      "id": "vivre-cordless-stick-v25000",
+      "date": "2026-12-09",
+      "category": "겨울·생활가전",
+      "emoji": "🧹",
+      "name": "비브르 무선 스틱 청소기 BLDC V25000",
+      "subtitle": "250W · 무선 · 화이트",
+      "point": "정가 26만 원 → 46% 할인 · 흡입력 만족 63%",
+      "price": {
+        "list": 260000,
+        "sale": 138000,
+        "discount": 46
+      },
+      "rating": 4.7,
+      "reviews": 31500,
+      "coupang": "https://link.coupang.com/a/jkY6SJjjXw",
+      "shorts": "https://youtube.com/shorts/TfN1q9PPfM8",
+      "video": "https://youtu.be/arIHbtYnQT0"
+    },
     {
       "id": "cuchen-pressure-rice-cooker-6",
       "date": "2026-12-08",
