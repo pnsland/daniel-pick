@@ -1,453 +1,472 @@
 {
-  "updated": "2026-12-10",
-  "channel": {
-    "name": "대니얼픽",
-    "nameEn": "Daniel's Pick",
-    "tagline": "영상 속 검증된 생필품·생활가전 모아보기",
-    "youtube": "https://www.youtube.com/@대니얼픽",
-    "blog": "https://blog.naver.com/pnsland"
+ "updated": "2026-12-10",
+ "channel": {
+  "name": "대니얼픽",
+  "nameEn": "Daniel's Pick",
+  "tagline": "영상 속 검증된 생필품·생활가전 모아보기",
+  "youtube": "https://www.youtube.com/@대니얼픽",
+  "blog": "https://blog.naver.com/pnsland"
+ },
+ "products": [
+  {
+   "id": "mooas-multi-hex-timer-mtc4-yellow",
+   "date": "2026-12-10",
+   "category": "생활가전",
+   "emoji": "⏱️",
+   "name": "무아스 멀티 육각 시계 타이머 2세대, MT-C4, 옐로우, 1개",
+   "subtitle": "툭 돌리면 시작 · 시계·알람·타이머 3 in 1 · 무음 알람",
+   "point": "18,900원 · 상품평 1,081개 · 최고 85% · 1,000명 이상 만족 · 내일 도착(로켓배송)",
+   "price": {
+    "list": 18900,
+    "sale": 18900,
+    "discount": 0
+   },
+   "rating": 4.8,
+   "reviews": 1081,
+   "coupang": "https://link.coupang.com/a/jmXO2fOR76",
+   "shorts": "https://youtube.com/shorts/s9XkgkNg91w",
+   "video": "https://youtu.be/WH8BAjmXX5s"
   },
-  "products": [
-    {
-      "id": "cuckoo-sodam-rice-cooker-1p-cr0155mw",
-      "date": "2026-12-10",
-      "category": "주방가전",
-      "emoji": "🍚",
-      "name": "쿠쿠 전기보온 소담밥솥 1인용, CR-0155MW, 매트화이트",
-      "subtitle": "손바닥만 한 1인용 · 1~1.5공기 · 12시간 보온",
-      "point": "정가 49,000원 → 10% 할인 · 상품평 1,480개 · 최고 84% · 내일 도착",
-      "price": {
-        "list": 49000,
-        "sale": 44000,
-        "discount": 10
-      },
-      "reviews": 1480,
-      "coupang": "https://link.coupang.com/a/jmSwMAr6Ie",
-      "shorts": "https://youtube.com/shorts/WUPynMW9_Jc",
-      "video": "https://youtu.be/HCFlHu3-hfg"
-    },
-    {
-      "id": "tattoo-scar-cover-tape-5m",
-      "date": "2026-12-10",
-      "category": "생활필수품",
-      "emoji": "🩹",
-      "name": "타투 문신 흉터 가리개 테이프 점 가리기 5m 자외선 차단, 10cm × 5m, 1개, 스킨",
-      "subtitle": "잘라 쓰는 살색 커버 테이프 · 문신·점·흉터 커버",
-      "point": "12,900원 · 별점 4.5 · 상품평 594개 · 내일 도착(판매자로켓) · 자외선 차단",
-      "price": {
-        "list": 12900,
-        "sale": 12900,
-        "discount": 0
-      },
-      "rating": 4.5,
-      "reviews": 594,
-      "coupang": "https://link.coupang.com/a/jmShu10JNs",
-      "shorts": "https://youtube.com/shorts/i8F3CQ7OX0E",
-      "video": "https://youtu.be/VJkqLnLqa-k"
-    },
-    {
-      "id": "jaemijon-windup-pet-pigeon-2set",
-      "date": "2026-12-10",
-      "category": "생활필수품",
-      "emoji": "🐦",
-      "name": "재미존 반려 태엽 비둘기 2종 세트, 회색 + 흰색, 2세트",
-      "subtitle": "태엽을 감으면 뒤뚱뒤뚱 · 2마리 세트",
-      "point": "정가 10,000원 → 42% 할인 · 별점 4.5 · 상품평 94개 · 로켓배송",
-      "price": {
-        "list": 10000,
-        "sale": 5800,
-        "discount": 42
-      },
-      "rating": 4.5,
-      "reviews": 94,
-      "coupang": "https://link.coupang.com/a/jmD0bcTAE8",
-      "shorts": "https://youtube.com/shorts/awzdJKcoKd4",
-      "video": "https://youtu.be/y_aLAyZ8RTE"
-    },
-    {
-      "id": "stupeed-shrimp-neck-pillow-40x30",
-      "date": "2026-12-10",
-      "category": "생활필수품",
-      "emoji": "🦐",
-      "name": "스투피드 새우 목베개, 1개",
-      "subtitle": "40×30cm · 커버 일체형",
-      "point": "9,740원 · 별점 4.5 · 상품평 62개 · 로켓배송",
-      "price": {
-        "sale": 9740
-      },
-      "rating": 4.5,
-      "reviews": 62,
-      "coupang": "https://link.coupang.com/a/jmD1yAJOHA",
-      "shorts": "https://youtube.com/shorts/p05YpjzjuYI",
-      "video": "https://youtu.be/R5xhdcQmxs4"
-    },
-    {
-      "id": "maxim-mocagold-coffeemix-100t",
-      "date": "2026-12-10",
-      "category": "생활필수품",
-      "emoji": "☕",
-      "name": "모카골드 커피믹스 12g × 100개입, 1.2kg",
-      "subtitle": "한 봉지 약 219원",
-      "point": "정가 24,900원 → 12% 할인 · 별점 5.0 · 상품평 848,210개",
-      "price": {
-        "list": 24900,
-        "sale": 21900,
-        "discount": 12
-      },
-      "rating": 5.0,
-      "reviews": 848210,
-      "coupang": "https://link.coupang.com/a/jmEbo9gQQm",
-      "shorts": "https://youtube.com/shorts/UG30K2bdNj0",
-      "video": "https://youtu.be/QY9UTg5wsU4"
-    },
-    {
-      "id": "kkokkobag-cute-chicken-plush-bag-28cm",
-      "date": "2026-12-09",
-      "category": "생활필수품",
-      "emoji": "🐔",
-      "name": "유니크한 엉뚱 매력 꼬꼬백 귀여운 닭 인형 가방, 화이트",
-      "subtitle": "28×20cm · 숄더스트랩 포함",
-      "point": "정가 14,700원 → 34% 할인 · 등 지퍼로 휴대폰·지갑 수납 · 별점 5.0",
-      "price": {
-        "list": 14700,
-        "sale": 9700,
-        "discount": 34
-      },
-      "rating": 5.0,
-      "reviews": 54,
-      "coupang": "https://link.coupang.com/a/jlkcwbpgFo",
-      "shorts": "https://youtube.com/shorts/KDihKKf-610",
-      "video": "https://youtu.be/RAsduk8Z0VY"
-    },
-    {
-      "id": "namman-duck-soap-dish-white-2",
-      "date": "2026-12-09",
-      "category": "생활필수품",
-      "emoji": "🦆",
-      "name": "낭만마켓 물빠짐 오리 비누 받침대, 화이트, 2개",
-      "subtitle": "화이트 2개 · 오리 부리 배수",
-      "point": "정가 15,000원 → 74% 할인 · 부리로 물이 빠져 비누가 뽀송 · 별점 4.5",
-      "price": {
-        "list": 15000,
-        "sale": 3890,
-        "discount": 74
-      },
-      "rating": 4.5,
-      "reviews": 150,
-      "coupang": "https://link.coupang.com/a/jlj4OD3j64",
-      "shorts": "https://youtube.com/shorts/bSaVaBksu8c",
-      "video": "https://youtu.be/W-b-Le-yrbQ"
-    },
-    {
-      "id": "melodysocks-long-fleece-sleep-socks-m172",
-      "date": "2026-12-09",
-      "category": "생활필수품",
-      "emoji": "🧦",
-      "name": "멜로디삭스 국산 롱 수면양말 m172",
-      "subtitle": "국산 · 무릎까지 오는 롱 · 극세사 양털",
-      "point": "발 시린 겨울밤용 · 별점 5.0 · 상품평 3,143개",
-      "price": {
-        "list": 24000,
-        "sale": 15900,
-        "discount": 33
-      },
-      "rating": 5.0,
-      "reviews": 3143,
-      "coupang": "https://link.coupang.com/a/ljljSZb4Nmm",
-      "shorts": "https://youtube.com/shorts/p2rT_fKuQSM",
-      "video": "https://youtu.be/Xe86pugzAao"
-    },
-    {
-      "id": "sparkle-unlabeled-water-2l-12",
-      "date": "2026-12-09",
-      "category": "생활필수품",
-      "emoji": "💧",
-      "name": "스파클 생수 무라벨, 2L, 12개",
-      "subtitle": "2L × 12병 · 무라벨",
-      "point": "라벨 없이 분리수거 · 한 병 524원꼴 · 별점 5.0",
-      "price": {
-        "list": 9190,
-        "sale": 6290,
-        "discount": 31
-      },
-      "rating": 5.0,
-      "reviews": 879071,
-      "coupang": "https://link.coupang.com/a/jkY20NvNFA",
-      "shorts": "https://youtube.com/shorts/b6jpF_-i0-s",
-      "video": "https://youtu.be/jM2bcqR9SKk"
-    },
-    {
-      "id": "hetbahn-white-rice-210g-24",
-      "date": "2026-12-09",
-      "category": "생활필수품",
-      "emoji": "🍚",
-      "name": "햇반 백미밥, 210g, 24개",
-      "subtitle": "210g × 24개 · 한 끼 1,087원꼴",
-      "point": "전자레인지에 데우면 따뜻한 밥 한 공기 · 별점 4.8",
-      "price": {
-        "list": 32890,
-        "sale": 26080,
-        "discount": 20
-      },
-      "rating": 4.8,
-      "reviews": 599907,
-      "coupang": "https://link.coupang.com/a/jkY4L5mtDE",
-      "shorts": "https://youtube.com/shorts/D5pLXdFT_gE",
-      "video": "https://youtu.be/zNT0LstwP78"
-    },
-    {
-      "id": "vivre-cordless-stick-v25000",
-      "date": "2026-12-09",
-      "category": "겨울·생활가전",
-      "emoji": "🧹",
-      "name": "비브르 무선 스틱 청소기 BLDC V25000",
-      "subtitle": "250W · 무선 · 화이트",
-      "point": "정가 26만 원 → 46% 할인 · 흡입력 만족 63%",
-      "price": {
-        "list": 260000,
-        "sale": 138000,
-        "discount": 46
-      },
-      "rating": 4.7,
-      "reviews": 31500,
-      "coupang": "https://link.coupang.com/a/jkY6SJjjXw",
-      "shorts": "https://youtube.com/shorts/TfN1q9PPfM8",
-      "video": "https://youtu.be/arIHbtYnQT0"
-    },
-    {
-      "id": "cuchen-pressure-rice-cooker-6",
-      "date": "2026-12-08",
-      "category": "겨울·생활가전",
-      "emoji": "🍚",
-      "name": "쿠첸 더핏 슬림 전기 압력밥솥 6인용",
-      "subtitle": "CRS-FSWD0640W · 화이트",
-      "point": "6인용 압력 취사 · 에너지효율 1등급 · 밥맛 만족 86%",
-      "price": {
-        "list": 209000,
-        "sale": 135590,
-        "discount": 35,
-        "wow": 127450,
-        "wowDiscount": 39
-      },
-      "rating": 4.7,
-      "reviews": 8114,
-      "coupang": "https://link.coupang.com/a/jjj1opCEVw",
-      "shorts": "https://youtube.com/shorts/Yb0i5iqtFZI",
-      "video": "https://youtu.be/d-QHg-rDrUI"
-    },
-    {
-      "id": "trio-antibacterial-dish-soap-12kg",
-      "date": "2026-12-08",
-      "category": "생활필수품",
-      "emoji": "🧽",
-      "name": "트리오 항균 주방세제 12kg",
-      "subtitle": "대용량 리필 · 100g당 122원",
-      "point": "향 73%·세척력 66% 만족 · 한 달 1만 명 이상 구매",
-      "price": {
-        "list": 25900,
-        "sale": 14680,
-        "discount": 43
-      },
-      "rating": 4.8,
-      "reviews": 121934,
-      "coupang": "https://link.coupang.com/a/jjjZCWp1KS",
-      "shorts": "https://youtube.com/shorts/X1mpd194DD0",
-      "video": "https://youtu.be/du1BP9jdNWU"
-    },
-    {
-      "id": "cuckoo-air-fryer-5-5l",
-      "date": "2026-12-07",
-      "category": "겨울·생활가전",
-      "emoji": "🍗",
-      "name": "쿠쿠 에어프라이어 5.5L",
-      "subtitle": "CAF-G0610TB · 블랙 · 터치식",
-      "point": "5.5L 바스켓형 · 무료배송 · 조리 간편 후기 87%",
-      "price": {
-        "list": 84860,
-        "sale": 78160,
-        "discount": 7
-      },
-      "rating": 4.8,
-      "reviews": 2663,
-      "coupang": "https://link.coupang.com/a/jhEZ0lzadE",
-      "shorts": "https://youtube.com/shorts/pcF77q0xDxM",
-      "video": "https://youtu.be/zlEw8oBl5g8"
-    },
-    {
-      "id": "happydays-pocket-hot-pack-40",
-      "date": "2026-12-07",
-      "category": "생활필수품",
-      "emoji": "🔥",
-      "name": "해피데이 따뜻해 포켓용 핫팩 100g 40개",
-      "subtitle": "국내생산 · 한 장 371원",
-      "point": "가로 10.5×세로 14cm · KC 안전확인 · 유통기한 2028년 이후",
-      "price": {
-        "sale": 14840
-      },
-      "rating": 4.7,
-      "reviews": 87916,
-      "coupang": "https://link.coupang.com/a/jhEYcfwgiy",
-      "shorts": "https://youtube.com/shorts/SM9Wv-idnsM",
-      "video": "https://youtu.be/Du6FeKUPysU"
-    },
-    {
-      "id": "ilsin-hanil-electric-blanket-queen",
-      "date": "2026-12-06",
-      "category": "겨울·생활가전",
-      "emoji": "🛏️",
-      "name": "일신한일의료기 27년형 전자파없는 원적외선 전기장판 퀸",
-      "subtitle": "차콜 · 150×200cm",
-      "point": "EMF 인증 · 과열방지·타이머 · 세탁 가능",
-      "price": {
-        "list": 210000,
-        "sale": 139000,
-        "discount": 33
-      },
-      "rating": 4.8,
-      "reviews": 2066,
-      "coupang": "https://link.coupang.com/a/jfZWLNXDWK",
-      "shorts": "https://youtube.com/shorts/0XVr9MifAiE",
-      "video": "https://youtu.be/1JwU9VGNbMw"
-    },
-    {
-      "id": "komem-baby-wipes-cap-100x10",
-      "date": "2026-12-06",
-      "category": "생활필수품",
-      "emoji": "💧",
-      "name": "코멧 오리지널 유아용 아기물티슈 캡형 100매×10개",
-      "subtitle": "1매당 11원 · 로켓배송",
-      "point": "한 달 10만 명 이상 구매되는 베이비 물티슈",
-      "price": {
-        "list": 18000,
-        "sale": 10890,
-        "discount": 39
-      },
-      "rating": 4.8,
-      "reviews": 496194,
-      "coupang": "https://link.coupang.com/a/jfZUSGMlJk",
-      "shorts": "https://youtube.com/shorts/8_CS_aHlOnQ",
-      "video": "https://youtu.be/vCSAOfJ7WQ8"
-    },
-    {
-      "id": "tech-baking-soda-liquid-detergent-3l",
-      "date": "2026-12-05",
-      "category": "생활필수품",
-      "emoji": "🧺",
-      "name": "테크 베이킹소다 실내건조 액체세제 3L",
-      "subtitle": "100ml당 294원",
-      "point": "실내건조 전용 · 한 달 2,000명 이상 구매",
-      "price": {
-        "list": 21900,
-        "sale": 8830,
-        "discount": 59
-      },
-      "reviews": 13513,
-      "coupang": "https://link.coupang.com/a/jelbI5OG0y",
-      "shorts": "https://youtube.com/shorts/oafNz-Kswr0",
-      "video": "https://youtu.be/ki28rCYlKXA"
-    },
-    {
-      "id": "komem-toilet-roll-30m-30",
-      "date": "2026-12-05",
-      "category": "생활필수품",
-      "emoji": "🧻",
-      "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤",
-      "subtitle": "10m당 133원",
-      "point": "한 달 20만 명 이상 구매되는 3겹 화장지",
-      "price": {
-        "list": 19900,
-        "sale": 11990,
-        "discount": 39
-      },
-      "rating": 4.7,
-      "reviews": 965062,
-      "coupang": "https://link.coupang.com/a/jek96Tc6U0",
-      "shorts": "https://youtube.com/shorts/Sn0LB6OBI8U",
-      "video": "https://youtu.be/oVoNYtgiPO0"
-    },
-    {
-      "id": "ricola-lemon-mint-342g",
-      "date": "2026-12-04",
-      "category": "뷰티·건강",
-      "emoji": "🍬",
-      "name": "무설탕 스위스 허브캔디 리콜라 레몬민트 342g",
-      "subtitle": "무설탕 · 342g",
-      "point": "가볍게 즐기는 무설탕 레몬민트",
-      "price": {
-        "sale": 11940
-      },
-      "rating": 5.0,
-      "reviews": 18919,
-      "coupang": "https://link.coupang.com/a/jcIFIw2apU",
-      "shorts": "https://youtube.com/shorts/0zo1ngs_MdQ",
-      "video": "https://www.youtube.com/watch?v=nP-TlZTV_SY"
-    },
-    {
-      "id": "hankyung-hee-mood-humidifier-4l",
-      "date": "2026-12-04",
-      "category": "겨울·생활가전",
-      "emoji": "💨",
-      "name": "한경희생활과학 초저소음 물멍 무드등 가습기 4L",
-      "subtitle": "HAAN-HD700M · 핑크 그레이",
-      "point": "4L 대용량 · 초저소음 · 무드등",
-      "price": {
-        "list": 44750,
-        "sale": 29890,
-        "discount": 33
-      },
-      "rating": 4.5,
-      "reviews": 4380,
-      "coupang": "https://link.coupang.com/a/jcGv1dRcE8",
-      "shorts": "https://youtube.com/shorts/OxLP9hQ5eyE",
-      "video": "https://www.youtube.com/watch?v=_fRG-TM3Orc"
-    },
-    {
-      "id": "snature-aqua-squalane-cream-80ml",
-      "date": "2026-12-03",
-      "category": "뷰티·건강",
-      "emoji": "🫧",
-      "name": "에스네이처 아쿠아 스쿠알란 수분크림 80ml",
-      "subtitle": "수분 보습 크림",
-      "point": "스쿠알란 수분 장벽 케어",
-      "coupang": "https://link.coupang.com/a/japYKU5Guq",
-      "shorts": "https://youtube.com/shorts/STsxqhX18YU",
-      "video": "https://www.youtube.com/watch?v=B-JyRBaUEhs"
-    },
-    {
-      "id": "kobayashi-heel-cream-stick-2",
-      "date": "2026-12-03",
-      "category": "뷰티·건강",
-      "emoji": "🦶",
-      "name": "고바야시 부드러운 발꿈치 풋크림 스틱 30g×2",
-      "subtitle": "스틱형 · 30g 2개",
-      "point": "손 안 묻히고 바르는 발꿈치 스틱",
-      "coupang": "https://link.coupang.com/a/i9SGwd8ewm",
-      "shorts": "https://youtube.com/shorts/uVuJPGhGoPA",
-      "video": "https://youtu.be/zNiljRFgxq4"
-    },
-    {
-      "id": "smiths-rosebud-salve-lip-balm-22g",
-      "date": "2026-12-03",
-      "category": "뷰티·건강",
-      "emoji": "💄",
-      "name": "스미스 로즈버드 살브 립밤 22g",
-      "subtitle": "로즈버드 살브 · 22g",
-      "point": "입술 보습 케어",
-      "coupang": "https://link.coupang.com/a/i9rXQbA2Zo",
-      "shorts": "https://youtube.com/shorts/oCme1wkggEs",
-      "video": "https://youtu.be/_Xo4iVnFUYY"
-    },
-    {
-      "id": "mogwa-30years-korean-quince-5kg",
-      "date": "2026-12-03",
-      "category": "뷰티·건강",
-      "emoji": "🍐",
-      "name": "모과만30년 국산 모과 5kg",
-      "subtitle": "국산 · 5kg",
-      "point": "30년 전통 국산 모과",
-      "coupang": "https://link.coupang.com/a/i9juxPephc",
-      "shorts": "https://youtube.com/shorts/zgnEvM0bl7k",
-      "video": "https://youtu.be/a1F7ZBON4bI"
-    }
-  ]
+  {
+   "id": "cuckoo-sodam-rice-cooker-1p-cr0155mw",
+   "date": "2026-12-10",
+   "category": "주방가전",
+   "emoji": "🍚",
+   "name": "쿠쿠 전기보온 소담밥솥 1인용, CR-0155MW, 매트화이트",
+   "subtitle": "손바닥만 한 1인용 · 1~1.5공기 · 12시간 보온",
+   "point": "정가 49,000원 → 10% 할인 · 상품평 1,480개 · 최고 84% · 내일 도착",
+   "price": {
+    "list": 49000,
+    "sale": 44000,
+    "discount": 10
+   },
+   "reviews": 1480,
+   "coupang": "https://link.coupang.com/a/jmSwMAr6Ie",
+   "shorts": "https://youtube.com/shorts/WUPynMW9_Jc",
+   "video": "https://youtu.be/HCFlHu3-hfg"
+  },
+  {
+   "id": "tattoo-scar-cover-tape-5m",
+   "date": "2026-12-10",
+   "category": "생활필수품",
+   "emoji": "🩹",
+   "name": "타투 문신 흉터 가리개 테이프 점 가리기 5m 자외선 차단, 10cm × 5m, 1개, 스킨",
+   "subtitle": "잘라 쓰는 살색 커버 테이프 · 문신·점·흉터 커버",
+   "point": "12,900원 · 별점 4.5 · 상품평 594개 · 내일 도착(판매자로켓) · 자외선 차단",
+   "price": {
+    "list": 12900,
+    "sale": 12900,
+    "discount": 0
+   },
+   "rating": 4.5,
+   "reviews": 594,
+   "coupang": "https://link.coupang.com/a/jmShu10JNs",
+   "shorts": "https://youtube.com/shorts/i8F3CQ7OX0E",
+   "video": "https://youtu.be/VJkqLnLqa-k"
+  },
+  {
+   "id": "jaemijon-windup-pet-pigeon-2set",
+   "date": "2026-12-10",
+   "category": "생활필수품",
+   "emoji": "🐦",
+   "name": "재미존 반려 태엽 비둘기 2종 세트, 회색 + 흰색, 2세트",
+   "subtitle": "태엽을 감으면 뒤뚱뒤뚱 · 2마리 세트",
+   "point": "정가 10,000원 → 42% 할인 · 별점 4.5 · 상품평 94개 · 로켓배송",
+   "price": {
+    "list": 10000,
+    "sale": 5800,
+    "discount": 42
+   },
+   "rating": 4.5,
+   "reviews": 94,
+   "coupang": "https://link.coupang.com/a/jmD0bcTAE8",
+   "shorts": "https://youtube.com/shorts/awzdJKcoKd4",
+   "video": "https://youtu.be/y_aLAyZ8RTE"
+  },
+  {
+   "id": "stupeed-shrimp-neck-pillow-40x30",
+   "date": "2026-12-10",
+   "category": "생활필수품",
+   "emoji": "🦐",
+   "name": "스투피드 새우 목베개, 1개",
+   "subtitle": "40×30cm · 커버 일체형",
+   "point": "9,740원 · 별점 4.5 · 상품평 62개 · 로켓배송",
+   "price": {
+    "sale": 9740
+   },
+   "rating": 4.5,
+   "reviews": 62,
+   "coupang": "https://link.coupang.com/a/jmD1yAJOHA",
+   "shorts": "https://youtube.com/shorts/p05YpjzjuYI",
+   "video": "https://youtu.be/R5xhdcQmxs4"
+  },
+  {
+   "id": "maxim-mocagold-coffeemix-100t",
+   "date": "2026-12-10",
+   "category": "생활필수품",
+   "emoji": "☕",
+   "name": "모카골드 커피믹스 12g × 100개입, 1.2kg",
+   "subtitle": "한 봉지 약 219원",
+   "point": "정가 24,900원 → 12% 할인 · 별점 5.0 · 상품평 848,210개",
+   "price": {
+    "list": 24900,
+    "sale": 21900,
+    "discount": 12
+   },
+   "rating": 5.0,
+   "reviews": 848210,
+   "coupang": "https://link.coupang.com/a/jmEbo9gQQm",
+   "shorts": "https://youtube.com/shorts/UG30K2bdNj0",
+   "video": "https://youtu.be/QY9UTg5wsU4"
+  },
+  {
+   "id": "kkokkobag-cute-chicken-plush-bag-28cm",
+   "date": "2026-12-09",
+   "category": "생활필수품",
+   "emoji": "🐔",
+   "name": "유니크한 엉뚱 매력 꼬꼬백 귀여운 닭 인형 가방, 화이트",
+   "subtitle": "28×20cm · 숄더스트랩 포함",
+   "point": "정가 14,700원 → 34% 할인 · 등 지퍼로 휴대폰·지갑 수납 · 별점 5.0",
+   "price": {
+    "list": 14700,
+    "sale": 9700,
+    "discount": 34
+   },
+   "rating": 5.0,
+   "reviews": 54,
+   "coupang": "https://link.coupang.com/a/jlkcwbpgFo",
+   "shorts": "https://youtube.com/shorts/KDihKKf-610",
+   "video": "https://youtu.be/RAsduk8Z0VY"
+  },
+  {
+   "id": "namman-duck-soap-dish-white-2",
+   "date": "2026-12-09",
+   "category": "생활필수품",
+   "emoji": "🦆",
+   "name": "낭만마켓 물빠짐 오리 비누 받침대, 화이트, 2개",
+   "subtitle": "화이트 2개 · 오리 부리 배수",
+   "point": "정가 15,000원 → 74% 할인 · 부리로 물이 빠져 비누가 뽀송 · 별점 4.5",
+   "price": {
+    "list": 15000,
+    "sale": 3890,
+    "discount": 74
+   },
+   "rating": 4.5,
+   "reviews": 150,
+   "coupang": "https://link.coupang.com/a/jlj4OD3j64",
+   "shorts": "https://youtube.com/shorts/bSaVaBksu8c",
+   "video": "https://youtu.be/W-b-Le-yrbQ"
+  },
+  {
+   "id": "melodysocks-long-fleece-sleep-socks-m172",
+   "date": "2026-12-09",
+   "category": "생활필수품",
+   "emoji": "🧦",
+   "name": "멜로디삭스 국산 롱 수면양말 m172",
+   "subtitle": "국산 · 무릎까지 오는 롱 · 극세사 양털",
+   "point": "발 시린 겨울밤용 · 별점 5.0 · 상품평 3,143개",
+   "price": {
+    "list": 24000,
+    "sale": 15900,
+    "discount": 33
+   },
+   "rating": 5.0,
+   "reviews": 3143,
+   "coupang": "https://link.coupang.com/a/ljljSZb4Nmm",
+   "shorts": "https://youtube.com/shorts/p2rT_fKuQSM",
+   "video": "https://youtu.be/Xe86pugzAao"
+  },
+  {
+   "id": "sparkle-unlabeled-water-2l-12",
+   "date": "2026-12-09",
+   "category": "생활필수품",
+   "emoji": "💧",
+   "name": "스파클 생수 무라벨, 2L, 12개",
+   "subtitle": "2L × 12병 · 무라벨",
+   "point": "라벨 없이 분리수거 · 한 병 524원꼴 · 별점 5.0",
+   "price": {
+    "list": 9190,
+    "sale": 6290,
+    "discount": 31
+   },
+   "rating": 5.0,
+   "reviews": 879071,
+   "coupang": "https://link.coupang.com/a/jkY20NvNFA",
+   "shorts": "https://youtube.com/shorts/b6jpF_-i0-s",
+   "video": "https://youtu.be/jM2bcqR9SKk"
+  },
+  {
+   "id": "hetbahn-white-rice-210g-24",
+   "date": "2026-12-09",
+   "category": "생활필수품",
+   "emoji": "🍚",
+   "name": "햇반 백미밥, 210g, 24개",
+   "subtitle": "210g × 24개 · 한 끼 1,087원꼴",
+   "point": "전자레인지에 데우면 따뜻한 밥 한 공기 · 별점 4.8",
+   "price": {
+    "list": 32890,
+    "sale": 26080,
+    "discount": 20
+   },
+   "rating": 4.8,
+   "reviews": 599907,
+   "coupang": "https://link.coupang.com/a/jkY4L5mtDE",
+   "shorts": "https://youtube.com/shorts/D5pLXdFT_gE",
+   "video": "https://youtu.be/zNT0LstwP78"
+  },
+  {
+   "id": "vivre-cordless-stick-v25000",
+   "date": "2026-12-09",
+   "category": "겨울·생활가전",
+   "emoji": "🧹",
+   "name": "비브르 무선 스틱 청소기 BLDC V25000",
+   "subtitle": "250W · 무선 · 화이트",
+   "point": "정가 26만 원 → 46% 할인 · 흡입력 만족 63%",
+   "price": {
+    "list": 260000,
+    "sale": 138000,
+    "discount": 46
+   },
+   "rating": 4.7,
+   "reviews": 31500,
+   "coupang": "https://link.coupang.com/a/jkY6SJjjXw",
+   "shorts": "https://youtube.com/shorts/TfN1q9PPfM8",
+   "video": "https://youtu.be/arIHbtYnQT0"
+  },
+  {
+   "id": "cuchen-pressure-rice-cooker-6",
+   "date": "2026-12-08",
+   "category": "겨울·생활가전",
+   "emoji": "🍚",
+   "name": "쿠첸 더핏 슬림 전기 압력밥솥 6인용",
+   "subtitle": "CRS-FSWD0640W · 화이트",
+   "point": "6인용 압력 취사 · 에너지효율 1등급 · 밥맛 만족 86%",
+   "price": {
+    "list": 209000,
+    "sale": 135590,
+    "discount": 35,
+    "wow": 127450,
+    "wowDiscount": 39
+   },
+   "rating": 4.7,
+   "reviews": 8114,
+   "coupang": "https://link.coupang.com/a/jjj1opCEVw",
+   "shorts": "https://youtube.com/shorts/Yb0i5iqtFZI",
+   "video": "https://youtu.be/d-QHg-rDrUI"
+  },
+  {
+   "id": "trio-antibacterial-dish-soap-12kg",
+   "date": "2026-12-08",
+   "category": "생활필수품",
+   "emoji": "🧽",
+   "name": "트리오 항균 주방세제 12kg",
+   "subtitle": "대용량 리필 · 100g당 122원",
+   "point": "향 73%·세척력 66% 만족 · 한 달 1만 명 이상 구매",
+   "price": {
+    "list": 25900,
+    "sale": 14680,
+    "discount": 43
+   },
+   "rating": 4.8,
+   "reviews": 121934,
+   "coupang": "https://link.coupang.com/a/jjjZCWp1KS",
+   "shorts": "https://youtube.com/shorts/X1mpd194DD0",
+   "video": "https://youtu.be/du1BP9jdNWU"
+  },
+  {
+   "id": "cuckoo-air-fryer-5-5l",
+   "date": "2026-12-07",
+   "category": "겨울·생활가전",
+   "emoji": "🍗",
+   "name": "쿠쿠 에어프라이어 5.5L",
+   "subtitle": "CAF-G0610TB · 블랙 · 터치식",
+   "point": "5.5L 바스켓형 · 무료배송 · 조리 간편 후기 87%",
+   "price": {
+    "list": 84860,
+    "sale": 78160,
+    "discount": 7
+   },
+   "rating": 4.8,
+   "reviews": 2663,
+   "coupang": "https://link.coupang.com/a/jhEZ0lzadE",
+   "shorts": "https://youtube.com/shorts/pcF77q0xDxM",
+   "video": "https://youtu.be/zlEw8oBl5g8"
+  },
+  {
+   "id": "happydays-pocket-hot-pack-40",
+   "date": "2026-12-07",
+   "category": "생활필수품",
+   "emoji": "🔥",
+   "name": "해피데이 따뜻해 포켓용 핫팩 100g 40개",
+   "subtitle": "국내생산 · 한 장 371원",
+   "point": "가로 10.5×세로 14cm · KC 안전확인 · 유통기한 2028년 이후",
+   "price": {
+    "sale": 14840
+   },
+   "rating": 4.7,
+   "reviews": 87916,
+   "coupang": "https://link.coupang.com/a/jhEYcfwgiy",
+   "shorts": "https://youtube.com/shorts/SM9Wv-idnsM",
+   "video": "https://youtu.be/Du6FeKUPysU"
+  },
+  {
+   "id": "ilsin-hanil-electric-blanket-queen",
+   "date": "2026-12-06",
+   "category": "겨울·생활가전",
+   "emoji": "🛏️",
+   "name": "일신한일의료기 27년형 전자파없는 원적외선 전기장판 퀸",
+   "subtitle": "차콜 · 150×200cm",
+   "point": "EMF 인증 · 과열방지·타이머 · 세탁 가능",
+   "price": {
+    "list": 210000,
+    "sale": 139000,
+    "discount": 33
+   },
+   "rating": 4.8,
+   "reviews": 2066,
+   "coupang": "https://link.coupang.com/a/jfZWLNXDWK",
+   "shorts": "https://youtube.com/shorts/0XVr9MifAiE",
+   "video": "https://youtu.be/1JwU9VGNbMw"
+  },
+  {
+   "id": "komem-baby-wipes-cap-100x10",
+   "date": "2026-12-06",
+   "category": "생활필수품",
+   "emoji": "💧",
+   "name": "코멧 오리지널 유아용 아기물티슈 캡형 100매×10개",
+   "subtitle": "1매당 11원 · 로켓배송",
+   "point": "한 달 10만 명 이상 구매되는 베이비 물티슈",
+   "price": {
+    "list": 18000,
+    "sale": 10890,
+    "discount": 39
+   },
+   "rating": 4.8,
+   "reviews": 496194,
+   "coupang": "https://link.coupang.com/a/jfZUSGMlJk",
+   "shorts": "https://youtube.com/shorts/8_CS_aHlOnQ",
+   "video": "https://youtu.be/vCSAOfJ7WQ8"
+  },
+  {
+   "id": "tech-baking-soda-liquid-detergent-3l",
+   "date": "2026-12-05",
+   "category": "생활필수품",
+   "emoji": "🧺",
+   "name": "테크 베이킹소다 실내건조 액체세제 3L",
+   "subtitle": "100ml당 294원",
+   "point": "실내건조 전용 · 한 달 2,000명 이상 구매",
+   "price": {
+    "list": 21900,
+    "sale": 8830,
+    "discount": 59
+   },
+   "reviews": 13513,
+   "coupang": "https://link.coupang.com/a/jelbI5OG0y",
+   "shorts": "https://youtube.com/shorts/oafNz-Kswr0",
+   "video": "https://youtu.be/ki28rCYlKXA"
+  },
+  {
+   "id": "komem-toilet-roll-30m-30",
+   "date": "2026-12-05",
+   "category": "생활필수품",
+   "emoji": "🧻",
+   "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤",
+   "subtitle": "10m당 133원",
+   "point": "한 달 20만 명 이상 구매되는 3겹 화장지",
+   "price": {
+    "list": 19900,
+    "sale": 11990,
+    "discount": 39
+   },
+   "rating": 4.7,
+   "reviews": 965062,
+   "coupang": "https://link.coupang.com/a/jek96Tc6U0",
+   "shorts": "https://youtube.com/shorts/Sn0LB6OBI8U",
+   "video": "https://youtu.be/oVoNYtgiPO0"
+  },
+  {
+   "id": "ricola-lemon-mint-342g",
+   "date": "2026-12-04",
+   "category": "뷰티·건강",
+   "emoji": "🍬",
+   "name": "무설탕 스위스 허브캔디 리콜라 레몬민트 342g",
+   "subtitle": "무설탕 · 342g",
+   "point": "가볍게 즐기는 무설탕 레몬민트",
+   "price": {
+    "sale": 11940
+   },
+   "rating": 5.0,
+   "reviews": 18919,
+   "coupang": "https://link.coupang.com/a/jcIFIw2apU",
+   "shorts": "https://youtube.com/shorts/0zo1ngs_MdQ",
+   "video": "https://www.youtube.com/watch?v=nP-TlZTV_SY"
+  },
+  {
+   "id": "hankyung-hee-mood-humidifier-4l",
+   "date": "2026-12-04",
+   "category": "겨울·생활가전",
+   "emoji": "💨",
+   "name": "한경희생활과학 초저소음 물멍 무드등 가습기 4L",
+   "subtitle": "HAAN-HD700M · 핑크 그레이",
+   "point": "4L 대용량 · 초저소음 · 무드등",
+   "price": {
+    "list": 44750,
+    "sale": 29890,
+    "discount": 33
+   },
+   "rating": 4.5,
+   "reviews": 4380,
+   "coupang": "https://link.coupang.com/a/jcGv1dRcE8",
+   "shorts": "https://youtube.com/shorts/OxLP9hQ5eyE",
+   "video": "https://www.youtube.com/watch?v=_fRG-TM3Orc"
+  },
+  {
+   "id": "snature-aqua-squalane-cream-80ml",
+   "date": "2026-12-03",
+   "category": "뷰티·건강",
+   "emoji": "🫧",
+   "name": "에스네이처 아쿠아 스쿠알란 수분크림 80ml",
+   "subtitle": "수분 보습 크림",
+   "point": "스쿠알란 수분 장벽 케어",
+   "coupang": "https://link.coupang.com/a/japYKU5Guq",
+   "shorts": "https://youtube.com/shorts/STsxqhX18YU",
+   "video": "https://www.youtube.com/watch?v=B-JyRBaUEhs"
+  },
+  {
+   "id": "kobayashi-heel-cream-stick-2",
+   "date": "2026-12-03",
+   "category": "뷰티·건강",
+   "emoji": "🦶",
+   "name": "고바야시 부드러운 발꿈치 풋크림 스틱 30g×2",
+   "subtitle": "스틱형 · 30g 2개",
+   "point": "손 안 묻히고 바르는 발꿈치 스틱",
+   "coupang": "https://link.coupang.com/a/i9SGwd8ewm",
+   "shorts": "https://youtube.com/shorts/uVuJPGhGoPA",
+   "video": "https://youtu.be/zNiljRFgxq4"
+  },
+  {
+   "id": "smiths-rosebud-salve-lip-balm-22g",
+   "date": "2026-12-03",
+   "category": "뷰티·건강",
+   "emoji": "💄",
+   "name": "스미스 로즈버드 살브 립밤 22g",
+   "subtitle": "로즈버드 살브 · 22g",
+   "point": "입술 보습 케어",
+   "coupang": "https://link.coupang.com/a/i9rXQbA2Zo",
+   "shorts": "https://youtube.com/shorts/oCme1wkggEs",
+   "video": "https://youtu.be/_Xo4iVnFUYY"
+  },
+  {
+   "id": "mogwa-30years-korean-quince-5kg",
+   "date": "2026-12-03",
+   "category": "뷰티·건강",
+   "emoji": "🍐",
+   "name": "모과만30년 국산 모과 5kg",
+   "subtitle": "국산 · 5kg",
+   "point": "30년 전통 국산 모과",
+   "coupang": "https://link.coupang.com/a/i9juxPephc",
+   "shorts": "https://youtube.com/shorts/zgnEvM0bl7k",
+   "video": "https://youtu.be/a1F7ZBON4bI"
+  }
+ ]
 }
