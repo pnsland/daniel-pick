@@ -9,6 +9,43 @@
   },
   "products": [
     {
+      "id": "cuckoo-sodam-rice-cooker-1p-cr0155mw",
+      "date": "2026-12-10",
+      "category": "주방가전",
+      "emoji": "🍚",
+      "name": "쿠쿠 전기보온 소담밥솥 1인용, CR-0155MW, 매트화이트",
+      "subtitle": "손바닥만 한 1인용 · 1~1.5공기 · 12시간 보온",
+      "point": "정가 49,000원 → 10% 할인 · 상품평 1,480개 · 최고 84% · 내일 도착",
+      "price": {
+        "list": 49000,
+        "sale": 44000,
+        "discount": 10
+      },
+      "reviews": 1480,
+      "coupang": "https://link.coupang.com/a/jmSwMAr6Ie",
+      "shorts": "https://youtube.com/shorts/WUPynMW9_Jc",
+      "video": "https://youtu.be/HCFlHu3-hfg"
+    },
+    {
+      "id": "tattoo-scar-cover-tape-5m",
+      "date": "2026-12-10",
+      "category": "생활필수품",
+      "emoji": "🩹",
+      "name": "타투 문신 흉터 가리개 테이프 점 가리기 5m 자외선 차단, 10cm × 5m, 1개, 스킨",
+      "subtitle": "잘라 쓰는 살색 커버 테이프 · 문신·점·흉터 커버",
+      "point": "12,900원 · 별점 4.5 · 상품평 594개 · 내일 도착(판매자로켓) · 자외선 차단",
+      "price": {
+        "list": 12900,
+        "sale": 12900,
+        "discount": 0
+      },
+      "rating": 4.5,
+      "reviews": 594,
+      "coupang": "https://link.coupang.com/a/jmShu10JNs",
+      "shorts": "https://youtube.com/shorts/i8F3CQ7OX0E",
+      "video": "https://youtu.be/VJkqLnLqa-k"
+    },
+    {
       "id": "jaemijon-windup-pet-pigeon-2set",
       "date": "2026-12-10",
       "category": "생활필수품",
