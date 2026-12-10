@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,61 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "jaemijon-windup-pet-pigeon-2set",
+      "date": "2026-12-10",
+      "category": "생활필수품",
+      "emoji": "🐦",
+      "name": "재미존 반려 태엽 비둘기 2종 세트, 회색 + 흰색, 2세트",
+      "subtitle": "태엽을 감으면 뒤뚱뒤뚱 · 2마리 세트",
+      "point": "정가 10,000원 → 42% 할인 · 별점 4.5 · 상품평 94개 · 로켓배송",
+      "price": {
+        "list": 10000,
+        "sale": 5800,
+        "discount": 42
+      },
+      "rating": 4.5,
+      "reviews": 94,
+      "coupang": "https://link.coupang.com/a/jmD0bcTAE8",
+      "shorts": "https://youtube.com/shorts/awzdJKcoKd4",
+      "video": "https://youtu.be/y_aLAyZ8RTE"
+    },
+    {
+      "id": "stupeed-shrimp-neck-pillow-40x30",
+      "date": "2026-12-10",
+      "category": "생활필수품",
+      "emoji": "🦐",
+      "name": "스투피드 새우 목베개, 1개",
+      "subtitle": "40×30cm · 커버 일체형",
+      "point": "9,740원 · 별점 4.5 · 상품평 62개 · 로켓배송",
+      "price": {
+        "sale": 9740
+      },
+      "rating": 4.5,
+      "reviews": 62,
+      "coupang": "https://link.coupang.com/a/jmD1yAJOHA",
+      "shorts": "https://youtube.com/shorts/p05YpjzjuYI",
+      "video": "https://youtu.be/R5xhdcQmxs4"
+    },
+    {
+      "id": "maxim-mocagold-coffeemix-100t",
+      "date": "2026-12-10",
+      "category": "생활필수품",
+      "emoji": "☕",
+      "name": "모카골드 커피믹스 12g × 100개입, 1.2kg",
+      "subtitle": "한 봉지 약 219원",
+      "point": "정가 24,900원 → 12% 할인 · 별점 5.0 · 상품평 848,210개",
+      "price": {
+        "list": 24900,
+        "sale": 21900,
+        "discount": 12
+      },
+      "rating": 5.0,
+      "reviews": 848210,
+      "coupang": "https://link.coupang.com/a/jmEbo9gQQm",
+      "shorts": "https://youtube.com/shorts/UG30K2bdNj0",
+      "video": "https://youtu.be/QY9UTg5wsU4"
+    },
     {
       "id": "kkokkobag-cute-chicken-plush-bag-28cm",
       "date": "2026-12-09",
