@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "channel": {
   "name": "대니얼픽",
   "nameEn": "Daniel's Pick",
@@ -8,6 +8,57 @@
   "blog": "https://blog.naver.com/pnsland"
  },
  "products": [
+  {
+   "id": "dadalnad-talking-cactus-35cm",
+   "date": "2026-12-11",
+   "category": "생활필수품",
+   "emoji": "🌵",
+   "name": "다다랜드 말하는 선인장 작동인형, 35cm",
+   "subtitle": "말 따라하기 · 노래에 맞춰 춤 · 높이 35cm",
+   "point": "8,900원 · 상품평 6,081개 · 별점 4.5 · 로켓배송 12/12(토) 도착",
+   "price": {
+    "sale": 8900
+   },
+   "rating": 4.5,
+   "reviews": 6081,
+   "coupang": "https://link.coupang.com/a/joiZtCT17Q",
+   "shorts": "https://youtube.com/shorts/ieIgKiIG-4U",
+   "video": "https://youtu.be/SA093u6h9bE"
+  },
+  {
+   "id": "hutdak-flipless-cap-3p-purple",
+   "date": "2026-12-11",
+   "category": "생활필수품",
+   "emoji": "🧴",
+   "name": "후딱 국내 제조 오리지날 거꾸로캡, 보라, 3개",
+   "subtitle": "펌프 대신 끼우면 삼발이로 서서 마지막 한 방울까지 · 세척 후 재사용",
+   "point": "5,000원(개당 1,667원) · 상품평 349개 · 국내 제조 · 로켓배송 12/12(토) 도착",
+   "price": {
+    "sale": 5000
+   },
+   "reviews": 349,
+   "coupang": "https://link.coupang.com/a/joi769pshU",
+   "shorts": "https://youtube.com/shorts/mLkZlt31L0Y",
+   "video": "https://youtu.be/XBOl0mm0GhI"
+  },
+  {
+   "id": "2080-jinjivalis-toothpaste-120g-3p",
+   "date": "2026-12-11",
+   "category": "생활필수품",
+   "emoji": "🪥",
+   "name": "2080 진지발리스 오리지날 치약, 120g, 3개",
+   "subtitle": "잇몸 케어 라인 · 120g 3개입",
+   "point": "5,160원(정가 7,900원 34% 할인) · 상품평 29,249개 · 2만 명 이상 만족 · 로켓배송 12/12(토) 도착",
+   "price": {
+    "list": 7900,
+    "sale": 5160,
+    "discount": 34
+   },
+   "reviews": 29249,
+   "coupang": "https://link.coupang.com/a/joi6p8F7N6",
+   "shorts": "https://youtube.com/shorts/bbL22VoZ5X4",
+   "video": "https://youtu.be/LkkL5Xvp2Is"
+  },
   {
    "id": "mooas-multi-hex-timer-mtc4-yellow",
    "date": "2026-12-10",
