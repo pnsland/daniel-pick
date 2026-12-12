@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "channel": {
   "name": "대니얼픽",
   "nameEn": "Daniel's Pick",
@@ -8,6 +8,58 @@
   "blog": "https://blog.naver.com/pnsland"
  },
  "products": [
+  {
+   "id": "roomnhome-steamed-potato-cushion",
+   "date": "2026-12-12",
+   "category": "생활필수품",
+   "emoji": "🥔",
+   "name": "룸앤홈 쿠션, 찐감자",
+   "subtitle": "29×40×15cm · 소파 장식·허리 받침",
+   "point": "7,920원 (정가 11,900원) · 상품평 763개 · 로켓배송",
+   "price": {
+    "list": 11900,
+    "sale": 7920
+   },
+   "reviews": 763,
+   "coupang": "https://link.coupang.com/a/jpXzWntnCm",
+   "shorts": "https://youtube.com/shorts/GPihGbV47Sg",
+   "video": "https://youtu.be/6dM2Y0W9-vI"
+  },
+  {
+   "id": "bleo-big-hood-wearable-blanket-150cm",
+   "date": "2026-12-12",
+   "category": "생활필수품",
+   "emoji": "🧣",
+   "name": "[150cm 특대형] 블레오 빅 후드 입는 담요 잠옷",
+   "subtitle": "총장 150cm(후드 40cm+기장 110cm) · 양면 극세사 · 큰 앞주머니",
+   "point": "18,900원 (정가 23,900원 · 20% 할인) · 상품평 278개 · 로켓배송",
+   "price": {
+    "list": 23900,
+    "sale": 18900,
+    "discount": 20
+   },
+   "reviews": 278,
+   "coupang": "https://link.coupang.com/a/jpXvdvWtwW",
+   "shorts": "https://youtube.com/shorts/9Qtl5q0Tkpc",
+   "video": "https://youtu.be/cijpdhyaad0"
+  },
+  {
+   "id": "downy-indoor-dry-fabric-softener-1l-2pack",
+   "date": "2026-12-12",
+   "category": "생활필수품",
+   "emoji": "🧺",
+   "name": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1L, 2개",
+   "subtitle": "실내건조 전용 · 100ml당 565원",
+   "point": "11,300원 (정가 19,000원) · 상품평 259,089개 · 로켓배송",
+   "price": {
+    "list": 19000,
+    "sale": 11300
+   },
+   "reviews": 259089,
+   "coupang": "https://link.coupang.com/a/jpXxXE2XyC",
+   "shorts": "https://youtube.com/shorts/lWtg6afHwX4",
+   "video": "https://youtu.be/lE79puEAMtc"
+  },
   {
    "id": "dadalnad-talking-cactus-35cm",
    "date": "2026-12-11",
