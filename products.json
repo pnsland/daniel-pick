@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "channel": {
   "name": "대니얼픽",
   "nameEn": "Daniel's Pick",
@@ -8,6 +8,25 @@
   "blog": "https://blog.naver.com/pnsland"
  },
  "products": [
+  {
+   "id": "supercamit-plush-fleece-winter-slipper",
+   "date": "2026-12-13",
+   "category": "생활필수품",
+   "emoji": "🥿",
+   "name": "슈퍼카미트 푹신 말랑 족저근막 방한 털 슬리퍼",
+   "subtitle": "남녀공용 · 말랑한 쿠션 창 · 겨울 털 안감",
+   "point": "19,800원 (정가 24,900원 · 20% 할인) · 상품평 2,170개 · 별점 4.5 · 무료배송",
+   "price": {
+    "list": 24900,
+    "sale": 19800,
+    "discount": 20
+   },
+   "rating": 4.5,
+   "reviews": 2170,
+   "coupang": "https://link.coupang.com/a/jrCiAIk38m",
+   "shorts": "https://youtube.com/shorts/s75LStFbFIQ",
+   "video": "https://youtu.be/OopPbGRmkyA"
+  },
   {
    "id": "roomnhome-steamed-potato-cushion",
    "date": "2026-12-12",
