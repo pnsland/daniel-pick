@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "channel": {
   "name": "대니얼픽",
   "nameEn": "Daniel's Pick",
@@ -8,6 +8,25 @@
   "blog": "https://blog.naver.com/pnsland"
  },
  "products": [
+  {
+   "id": "haan-graphene-ptc-heater-ptc2280ay",
+   "date": "2026-12-14",
+   "category": "겨울·생활가전",
+   "emoji": "🔥",
+   "name": "한경희 초저소음 그래핀 PTC 온풍기, PTC-2280AY, 화이트",
+   "subtitle": "3초 발열 · 1단 1,200W / 2단 2,000W · 리모컨·좌우 회전·타이머·전도 안전장치",
+   "point": "99,000원 (정가 199,000원 · 50% 할인) · 상품평 2,533개 · 별점 4.5 · 무료배송",
+   "price": {
+    "list": 199000,
+    "sale": 99000,
+    "discount": 50
+   },
+   "rating": 4.5,
+   "reviews": 2533,
+   "coupang": "https://link.coupang.com/a/jthjFTHNhk",
+   "shorts": "https://youtube.com/shorts/Ng9DvjAWRDk",
+   "video": "https://youtu.be/BSW2v0txKTk"
+  },
   {
    "id": "supercamit-plush-fleece-winter-slipper",
    "date": "2026-12-13",
