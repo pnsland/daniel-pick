@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,25 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "cuckoo-microwave-dial-20l-cmw-a201dw",
+      "date": "2026-12-16",
+      "category": "겨울·생활가전",
+      "emoji": "♨️",
+      "name": "쿠쿠 전자레인지 다이얼식 20L, CMW-A201DW",
+      "subtitle": "20L · 다이얼식 · 로켓배송 내일 도착",
+      "point": "61,180원 (정가 표시 62,000원 · 2% 할인) · 상품평 45,346개 · 별점 4.7 · 주방용품 베스트 8위",
+      "price": {
+        "list": 62000,
+        "sale": 61180,
+        "discount": 2
+      },
+      "rating": 4.7,
+      "reviews": 45346,
+      "coupang": "https://link.coupang.com/a/jwCf75e3lQ",
+      "shorts": "https://youtube.com/shorts/Rjnbl6hPZqc",
+      "video": "https://youtu.be/dlYmSVgfEmg"
+    },
     {
       "id": "heinne-dustfree-hotel-towel-10p-sandcream",
       "date": "2026-12-15",
