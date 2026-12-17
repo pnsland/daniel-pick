@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,25 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "shawermate-goatmilk-bodywash-manuka-honey-800ml-2p",
+      "date": "2026-12-17",
+      "category": "생활필수품",
+      "emoji": "🧴",
+      "name": "샤워메이트 산양유 바디워시 마누카허니, 800ml, 2개",
+      "subtitle": "800ml × 2개 = 1.6L · 약산성 pH 4.5~5.5 · 펌프형 · 로켓배송 내일 도착",
+      "point": "10,340원 (정가 표시 39,800원 · 74% 할인) · 100ml당 646원 · 상품평 2,914개 · 별점 4.8",
+      "price": {
+        "list": 39800,
+        "sale": 10340,
+        "discount": 74
+      },
+      "rating": 4.8,
+      "reviews": 2914,
+      "coupang": "https://link.coupang.com/a/jyf2V5iBaK",
+      "shorts": "https://youtube.com/shorts/hGxshzkiM1w",
+      "video": "https://youtu.be/BuRds8Dfono"
+    },
     {
       "id": "cuckoo-microwave-dial-20l-cmw-a201dw",
       "date": "2026-12-16",
