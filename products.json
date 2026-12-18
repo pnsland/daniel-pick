@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,25 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "dolce-gusto-genio-s-basic-9784-graphite",
+      "date": "2026-12-18",
+      "category": "겨울·생활가전",
+      "emoji": "☕",
+      "name": "돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 그라파이트",
+      "subtitle": "캡슐 커피머신 · 15bar · 최대 300ml XL · 물통 0.8L · 폭 11cm · 로켓배송 내일 도착",
+      "point": "65,460원 (정가 129,000원 · 49% 할인) · 상품평 7,489개 · 별점 4.8 · 무료배송",
+      "price": {
+        "list": 129000,
+        "sale": 65460,
+        "discount": 49
+      },
+      "rating": 4.8,
+      "reviews": 7489,
+      "coupang": "https://link.coupang.com/a/jzVa0vbwbI",
+      "shorts": "https://youtube.com/shorts/7Aqy2mz6OmU",
+      "video": "https://youtu.be/LVbXqx5_zuM"
+    },
     {
       "id": "shawermate-goatmilk-bodywash-manuka-honey-800ml-2p",
       "date": "2026-12-17",
