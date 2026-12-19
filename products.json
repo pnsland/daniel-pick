@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "silkytherapy-heat-enhancer-shampoo-musk-floral-500ml",
+      "date": "2026-12-19",
+      "category": "생활필수품",
+      "emoji": "🧴",
+      "name": "실크테라피 히트인핸서 모발 강화 샴푸 머스크 플로럴, 500ml, 1개",
+      "subtitle": "500ml · 펌프형 · 약산성 pH 6.5 · 드라이·고데기 열손상 보호 · 로켓배송",
+      "point": "와우회원가 13,510원 (정가 30,400원 · 56% 할인) · 일반 16,900원 · 상품평 1,145개 · 별점 5.0",
+      "price": {
+        "list": 30400,
+        "sale": 16900,
+        "discount": 44,
+        "wow": 13510,
+        "wowDiscount": 56
+      },
+      "rating": 5.0,
+      "reviews": 1145,
+      "coupang": "https://link.coupang.com/a/jBzVfbnBbo",
+      "shorts": "https://youtube.com/shorts/fa5cP7SJJAI",
+      "video": "https://youtu.be/b72tQFHML4g"
+    },
     {
       "id": "dolce-gusto-genio-s-basic-9784-graphite",
       "date": "2026-12-18",
