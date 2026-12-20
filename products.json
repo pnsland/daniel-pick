@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "nuart-dual-magnetic-hand-warmer-6000mah-white",
+      "date": "2026-12-20",
+      "category": "겨울·생활가전",
+      "emoji": "🔥",
+      "name": "누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트, Dual Hand Warmer",
+      "subtitle": "양면발열 · 3단계 온도 · 6,000mAh(3,000×2) · USB-C 충전 · 200g · 자석 분리형 · 로켓배송",
+      "point": "와우회원가 15,000원 (정가 39,900원 · 62% 할인) · 일반 18,000원 · 상품평 550개 · 별점 4.5",
+      "price": {
+        "list": 39900,
+        "sale": 18000,
+        "discount": 54,
+        "wow": 15000,
+        "wowDiscount": 62
+      },
+      "rating": 4.5,
+      "reviews": 550,
+      "coupang": "https://link.coupang.com/a/jDeRYeRyjk",
+      "shorts": "https://youtube.com/shorts/NyfnhQI9NbY",
+      "video": "https://youtu.be/AZeu5vdJKLk"
+    },
     {
       "id": "silkytherapy-heat-enhancer-shampoo-musk-floral-500ml",
       "date": "2026-12-19",
