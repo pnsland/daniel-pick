@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "prettycare-c2-robot-vacuum-mop",
+      "date": "2026-12-21",
+      "category": "겨울·생활가전",
+      "emoji": "🤖",
+      "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+      "subtitle": "물걸레 겸용 · 5,000Pa · 4,400mAh 최대 150분 · 7.8cm 슬림 · 자동충전 복귀 · 로켓배송",
+      "point": "와우회원가 115,800원 (정가 199,900원 · 42% 할인) · 일반 121,900원 · 상품평 2,602개 · 별점 4.5",
+      "price": {
+        "list": 199900,
+        "sale": 121900,
+        "discount": 39,
+        "wow": 115800,
+        "wowDiscount": 42
+      },
+      "rating": 4.5,
+      "reviews": 2602,
+      "coupang": "https://link.coupang.com/a/jETOuqrnY4",
+      "shorts": "https://youtube.com/shorts/eaveT0f0Xs0",
+      "video": "https://youtu.be/PQEEArH407U"
+    },
     {
       "id": "nuart-dual-magnetic-hand-warmer-6000mah-white",
       "date": "2026-12-20",
