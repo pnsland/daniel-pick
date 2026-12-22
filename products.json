@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "glasslock-purple-round-doorpocket-720ml-2p",
+      "date": "2026-12-22",
+      "category": "생활필수품",
+      "emoji": "🫙",
+      "name": "글라스락 퍼플에디션 원형 도어포켓 밀폐용기, 720ml, 2개",
+      "subtitle": "냉장고 도어포켓 전용 원형 유리 · 120℃ 내열 전자레인지 바로 · 4면 결착 실리콘 패킹 · 로켓배송",
+      "point": "와우회원가 8,850원 (정가 38,100원 · 76% 할인) · 일반 12,400원 · 상품평 7,861개 · 별점 4.7",
+      "price": {
+        "list": 38100,
+        "sale": 12400,
+        "discount": 67,
+        "wow": 8850,
+        "wowDiscount": 76
+      },
+      "rating": 4.7,
+      "reviews": 7861,
+      "coupang": "https://link.coupang.com/a/jGyoV120Xs",
+      "shorts": "https://youtube.com/shorts/kcaYNX14yNU",
+      "video": "https://youtu.be/ohBx2kyXrQE"
+    },
     {
       "id": "prettycare-c2-robot-vacuum-mop",
       "date": "2026-12-21",
