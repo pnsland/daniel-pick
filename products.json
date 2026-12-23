@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "teendow-c5-wet-fabric-cleaner-white",
+      "date": "2026-12-23",
+      "category": "겨울·생활가전",
+      "emoji": "🧽",
+      "name": "틴도우 다용도 물흡입 패브릭 청소기 가정용 카페트 매트리스 습식청소기, 화이트, C5",
+      "subtitle": "물흡입 패브릭 습식청소기 · 11,000Pa · 1,500ml/800ml 듀얼 물탱크 · 브러시 2종 · 로켓배송",
+      "point": "골드박스 와우회원가 99,900원 (정가 159,900원 · 37% 할인) · 일반 106,600원 · 상품평 270개 · 별점 5.0",
+      "price": {
+        "list": 159900,
+        "sale": 106600,
+        "discount": 33,
+        "wow": 99900,
+        "wowDiscount": 37
+      },
+      "rating": 5.0,
+      "reviews": 270,
+      "coupang": "https://link.coupang.com/a/jIdoLhadLU",
+      "shorts": "https://youtube.com/shorts/Pi4FRN08Low",
+      "video": "https://youtu.be/XgA77SIZB6E"
+    },
     {
       "id": "glasslock-purple-round-doorpocket-720ml-2p",
       "date": "2026-12-22",
