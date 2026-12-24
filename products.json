@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "coca-cola-original-900ml-6",
+      "date": "2026-12-24",
+      "category": "생활필수품",
+      "emoji": "🥤",
+      "name": "코카콜라 오리지널, 900ml, 6개",
+      "subtitle": "900ml × 6병(총 5.4L) · 국내 생산 · 로켓배송 · 홈파티·배달음식에 딱",
+      "point": "골드박스 와우회원가 7,560원 (정가 20,250원 · 62% 할인) · 일반 9,460원 · 상품평 120,837개 · 별점 5.0",
+      "price": {
+        "list": 20250,
+        "sale": 9460,
+        "discount": 53,
+        "wow": 7560,
+        "wowDiscount": 62
+      },
+      "rating": 5.0,
+      "reviews": 120837,
+      "coupang": "https://link.coupang.com/a/jJSkn8Bt9M",
+      "shorts": "https://youtube.com/shorts/WdqHlJeHiPo",
+      "video": "https://youtu.be/ppWTjWahckI"
+    },
     {
       "id": "teendow-c5-wet-fabric-cleaner-white",
       "date": "2026-12-23",
