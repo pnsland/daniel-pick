@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "jmw-aiflo-mini-hair-dryer-sda5a01a",
+      "date": "2026-12-25",
+      "category": "겨울·생활가전",
+      "emoji": "💨",
+      "name": "JMW 에이플로 온도 센서 플라즈마 미니 드라이기, 화이트 오렌지팝, SDA5A01A",
+      "subtitle": "265g 초경량 미니 · AI 거리 감지 온도 센서 · BLDC 1100W · 플라즈마 케어 · 로켓배송",
+      "point": "골드박스 와우회원가 57,900원 (정가 109,000원 · 47% 할인) · 일반 69,000원 · 상품평 336개 · 별점 5.0",
+      "price": {
+        "list": 109000,
+        "sale": 69000,
+        "discount": 37,
+        "wow": 57900,
+        "wowDiscount": 47
+      },
+      "rating": 5.0,
+      "reviews": 336,
+      "coupang": "https://link.coupang.com/a/jLw5t3S2DY",
+      "shorts": "https://youtube.com/shorts/CoW5CWe8R50",
+      "video": "https://youtu.be/OJ31r6jS2fo"
+    },
     {
       "id": "coca-cola-original-900ml-6",
       "date": "2026-12-24",
