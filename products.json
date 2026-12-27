@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "hanilife-magnetic-windshield-curtain-120x220-cream",
+      "date": "2026-12-27",
+      "category": "겨울·생활가전",
+      "emoji": "🚪",
+      "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막, 크림베이지, 120 x 220 cm, 1개",
+      "subtitle": "자석 양문형 · 방수코팅 엠보싱 · 고정끈 포함 · 120×220cm · 로켓배송",
+      "point": "골드박스 와우회원가 20,310원 (정가 39,900원 · 49% 할인) · 일반 23,900원 · 상품평 964개 · 별점 4.5",
+      "price": {
+        "list": 39900,
+        "sale": 23900,
+        "discount": 40,
+        "wow": 20310,
+        "wowDiscount": 49
+      },
+      "rating": 4.5,
+      "reviews": 964,
+      "coupang": "https://link.coupang.com/a/jORL66VBdY",
+      "shorts": "https://youtube.com/shorts/0MFvvCNX0Is",
+      "video": "https://youtu.be/r2ZW4v4oRjE"
+    },
     {
       "id": "jmw-aiflo-mini-hair-dryer-sda5a01a",
       "date": "2026-12-25",
