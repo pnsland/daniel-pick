@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "duplex-foldable-warmer-box-partition-heater-dp-ph70x",
+      "date": "2026-12-28",
+      "category": "겨울·생활가전",
+      "emoji": "🔥",
+      "name": "듀플렉스 접이식 워머박스 파티션히터, DP-PH70X",
+      "subtitle": "3면 접이식 파티션 히터 · 강·중·약 3단계 온도조절 · 3시간 자동 차단 · 165W · KC 안전인증 · 로켓배송",
+      "point": "골드박스 와우회원가 34,800원 (정가 146,000원 · 76% 할인) · 일반 37,800원 · 상품평 1,493개 · 별점 4.6",
+      "price": {
+        "list": 146000,
+        "sale": 37800,
+        "discount": 74,
+        "wow": 34800,
+        "wowDiscount": 76
+      },
+      "rating": 4.6,
+      "reviews": 1493,
+      "coupang": "https://link.coupang.com/a/jQvOfitFSu",
+      "shorts": "https://youtube.com/shorts/3EPtu7B8C40",
+      "video": "https://youtu.be/oRgptDvegg8"
+    },
     {
       "id": "hanilife-magnetic-windshield-curtain-120x220-cream",
       "date": "2026-12-27",
