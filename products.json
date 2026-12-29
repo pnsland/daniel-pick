@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "doble-cut-resistant-antibacterial-cutting-board-charcoal",
+      "date": "2026-12-29",
+      "category": "생활필수품",
+      "emoji": "🔪",
+      "name": "도블레 칼집나지 않는 항균도마, 차콜, 1개",
+      "subtitle": "TPU 항균 소재 · 중 345×237×2.5mm · 물흐름 방지홈 · 걸이 구멍 · 국내 생산",
+      "point": "골드박스 와우회원가 9,950원 (정가 41,000원 · 76% 할인) · 일반 14,900원 · 상품평 9,999+개 · 별점 4.5",
+      "price": {
+        "list": 41000,
+        "sale": 14900,
+        "discount": 64,
+        "wow": 9950,
+        "wowDiscount": 76
+      },
+      "rating": 4.5,
+      "reviews": 9999,
+      "coupang": "https://link.coupang.com/a/jSa25ZW5PE",
+      "shorts": "https://youtube.com/shorts/T84uoyXYIBI",
+      "video": "https://youtu.be/Du27l4M7vOI"
+    },
     {
       "id": "duplex-foldable-warmer-box-partition-heater-dp-ph70x",
       "date": "2026-12-28",
