@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "energizer-max-aa-alkaline-battery-dp-pack-16",
+      "date": "2026-12-30",
+      "category": "생활필수품",
+      "emoji": "🔋",
+      "name": "에너자이저 맥스 알카라인 AA 건전지 DP팩, 1개, 16개입",
+      "subtitle": "AA 1.5V 알카라인 16개입 · 무수은 · 누액 방지 설계 · 최대 12년 에너지 보존(제품 표기)",
+      "point": "골드박스 와우회원가 8,900원 (정가 25,900원 · 66% 할인) · 일반 12,900원 · 한 알 556원 · 상품평 2,366개 · 별점 5.0",
+      "price": {
+        "list": 25900,
+        "sale": 12900,
+        "discount": 50,
+        "wow": 8900,
+        "wowDiscount": 66
+      },
+      "rating": 5.0,
+      "reviews": 2366,
+      "coupang": "https://link.coupang.com/a/jTQduGEn3Q",
+      "shorts": "https://youtube.com/shorts/2ulh-JsaWuk",
+      "video": "https://youtu.be/ySXbBo4AmZw"
+    },
     {
       "id": "doble-cut-resistant-antibacterial-cutting-board-charcoal",
       "date": "2026-12-29",
