@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "moderner-phone-jail-timer-lock-box-white",
+      "date": "2026-12-31",
+      "category": "생활필수품",
+      "emoji": "📵",
+      "name": "모더너리 핸드폰 감옥 타이머 락 박스, 1개, 화이트",
+      "subtitle": "휴대폰 넣고 시간 설정 → 정한 시간 동안 잠금 · 앱 잠금과 달리 폰 자체를 가두는 방식 · 화이트",
+      "point": "골드박스 일반 12,900원 (정가 42,900원 · 70% 할인) · 와우 10,960원 (74% 할인) · 상품평 1,184개 · 별점 4.5",
+      "price": {
+        "list": 42900,
+        "sale": 12900,
+        "discount": 70,
+        "wow": 10960,
+        "wowDiscount": 74
+      },
+      "rating": 4.5,
+      "reviews": 1184,
+      "coupang": "https://link.coupang.com/a/jVuCeT1cbs",
+      "shorts": "https://youtube.com/shorts/G-oVBL3Mv18",
+      "video": "https://youtu.be/L7K3UIxeIWE"
+    },
     {
       "id": "energizer-max-aa-alkaline-battery-dp-pack-16",
       "date": "2026-12-30",
