@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "vitalplant-induction-rollpan-new-original-gray-25cm",
+      "date": "2027-01-01",
+      "category": "생활필수품",
+      "emoji": "🍳",
+      "name": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이, 25cm, 1개",
+      "subtitle": "회전날개가 계속 뒤집고 섞어 주는 자동회전냄비 · 기름 배출구 · 세라믹 코팅 · 인덕션·가스·하이라이트 사용 가능",
+      "point": "골드박스 일반 109,800원 (정가 399,000원 · 72% 할인) · 와우 98,000원 (75% 할인) · 상품평 5,958개 · 별점 5.0",
+      "price": {
+        "list": 399000,
+        "sale": 109800,
+        "discount": 72,
+        "wow": 98000,
+        "wowDiscount": 75
+      },
+      "rating": 5.0,
+      "reviews": 5958,
+      "coupang": "https://link.coupang.com/a/jW94LcYsbk",
+      "shorts": "https://youtube.com/shorts/DWLnaipfG4Q",
+      "video": "https://youtu.be/R4_oxgw9p20"
+    },
     {
       "id": "moderner-phone-jail-timer-lock-box-white",
       "date": "2026-12-31",
