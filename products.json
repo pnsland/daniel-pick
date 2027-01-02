@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "channel": {
     "name": "대니얼픽",
     "nameEn": "Daniel's Pick",
@@ -8,6 +8,27 @@
     "blog": "https://blog.naver.com/pnsland"
   },
   "products": [
+    {
+      "id": "aromaesse-scentclassic-large-diffuser-montblanc-lavender-500ml-2pack",
+      "date": "2027-01-02",
+      "category": "생활필수품",
+      "emoji": "🌿",
+      "name": "아로마엣세 센트클래식 대용량 디퓨저, 몽블랑라벤더, 500ml, 2개",
+      "subtitle": "뚜껑 열고 리드스틱만 꽂으면 은은하게 퍼지는 리드 디퓨저 · 500ml 두 병 · 몽블랑라벤더 향 · 리드스틱 10개",
+      "point": "골드박스 일반 16,800원 (정가 36,000원 · 53% 할인) · 와우 13,100원 (64% 할인) · 상품평 3,858개 · 별점 4.5",
+      "price": {
+        "list": 36000,
+        "sale": 16800,
+        "discount": 53,
+        "wow": 13100,
+        "wowDiscount": 64
+      },
+      "rating": 4.5,
+      "reviews": 3858,
+      "coupang": "https://link.coupang.com/a/jYOQHJDjjg",
+      "shorts": "https://youtube.com/shorts/c-5QJNX-__I",
+      "video": "https://youtu.be/N_DAt_5-oYE"
+    },
     {
       "id": "vitalplant-induction-rollpan-new-original-gray-25cm",
       "date": "2027-01-01",
